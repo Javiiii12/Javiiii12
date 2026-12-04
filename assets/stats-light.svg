@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="320" viewBox="0 0 1180 320" role="img" aria-label="GitHub metrics of Javiiii12">
+<defs>
+  <clipPath id="frame"><rect width="1180" height="320" rx="18"/></clipPath>
+  <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+    <circle cx="1.5" cy="1.5" r="1" fill="#94A3B8" opacity="0.4"/>
+  </pattern>
+  <radialGradient id="fade" cx="40%" cy="20%" r="90%">
+    <stop offset="0%" stop-color="#fff" stop-opacity="0.8"/>
+    <stop offset="100%" stop-color="#fff" stop-opacity="0"/>
+  </radialGradient>
+  <mask id="gridMask"><rect width="1180" height="320" fill="url(#fade)"/></mask>
+  <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#0891B2" stop-opacity="0.12"/>
+    <stop offset="100%" stop-color="#0891B2" stop-opacity="0"/>
+  </radialGradient>
+  <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#0891B2"/>
+    <stop offset="100%" stop-color="#16A34A"/>
+  </linearGradient>
+</defs>
+<g clip-path="url(#frame)">
+  <rect width="1180" height="320" fill="#F8FAFC"/>
+  <rect width="1180" height="320" fill="url(#dots)" mask="url(#gridMask)"/>
+  <ellipse cx="300" cy="140" rx="320" ry="240" fill="url(#glow)"/>
+
+  <circle cx="28" cy="27" r="5" fill="#D97706" opacity="0.9"/>
+  <circle cx="46" cy="27" r="5" fill="#16A34A" opacity="0.9"/>
+  <circle cx="64" cy="27" r="5" fill="#0891B2" opacity="0.9"/>
+  <text x="590" y="32" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#475569" letter-spacing="1.5">javier@jmv: ~/metrics &#8212; auto</text>
+  <text x="1132" y="32" text-anchor="end" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#16A34A" letter-spacing="1.5">[ UPDATED 2026-12-04 ]</text>
+  <line x1="0" y1="54" x2="1180" y2="54" stroke="#E2E8F0"/>
+
+  <text x="40" y="94" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#0891B2" letter-spacing="3">// ACTIVITY_LOG</text>
+  <text x="620" y="94" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#0891B2" letter-spacing="3">// TOP_LANGUAGES</text>
+  <text x="1120" y="94" text-anchor="end" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#64748B" letter-spacing="1.5">771.105 BYTES</text>
+
+  <rect x="40" y="112" width="250" height="70" rx="9" fill="#FFFFFF" stroke="#E2E8F0"/><text x="58" y="142" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#64748B" letter-spacing="2">CONTRIBUTIONS_12M</text><text x="58" y="170" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="28" font-weight="800" fill="#0891B2">260</text><rect x="310" y="112" width="250" height="70" rx="9" fill="#FFFFFF" stroke="#E2E8F0"/><text x="328" y="142" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#64748B" letter-spacing="2">ACTIVE_DAYS_12M</text><text x="328" y="170" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="28" font-weight="800" fill="#16A34A">28</text><rect x="40" y="194" width="250" height="70" rx="9" fill="#FFFFFF" stroke="#E2E8F0"/><text x="58" y="224" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#64748B" letter-spacing="2">LONGEST_STREAK</text><text x="58" y="252" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="28" font-weight="800" fill="#D97706">4d</text><rect x="310" y="194" width="250" height="70" rx="9" fill="#FFFFFF" stroke="#E2E8F0"/><text x="328" y="224" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="10" fill="#64748B" letter-spacing="2">PUBLIC_REPOS</text><text x="328" y="252" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="28" font-weight="800" fill="#0F172A">5</text>
+  <text x="620" y="126" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#475569">JavaScript</text><text x="1120" y="126" text-anchor="end" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#64748B">83.9%</text><rect x="620" y="133" width="500" height="6" rx="3" fill="#E2E8F0" opacity="0.55"/><rect x="620" y="133" width="419" height="6" rx="3" fill="#CA8A04"/><text x="620" y="155" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#475569">HTML</text><text x="1120" y="155" text-anchor="end" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#64748B">8.0%</text><rect x="620" y="162" width="500" height="6" rx="3" fill="#E2E8F0" opacity="0.55"/><rect x="620" y="162" width="40" height="6" rx="3" fill="#EA580C"/><text x="620" y="184" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#475569">TypeScript</text><text x="1120" y="184" text-anchor="end" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#64748B">7.5%</text><rect x="620" y="191" width="500" height="6" rx="3" fill="#E2E8F0" opacity="0.55"/><rect x="620" y="191" width="38" height="6" rx="3" fill="#2563EB"/><text x="620" y="213" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="12" fill="#475569">CSS</text><text x="1120" y="213" text-anchor="end" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="11" fill="#64748B">0.6%</text><rect x="620" y="220" width="500" height="6" rx="3" fill="#E2E8F0" opacity="0.55"/><rect x="620" y="220" width="6" height="6" rx="3" fill="#9333EA"/>
+
+  <line x1="594" y1="84" x2="594" y2="258" stroke="#E2E8F0" opacity="0.9"/>
+
+  <line x1="0" y1="286" x2="1180" y2="286" stroke="#E2E8F0"/>
+  <line x1="0" y1="286" x2="1180" y2="286" stroke="url(#accent)" opacity="0.5"/>
+  <text x="40" y="309" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#64748B" letter-spacing="1">github.com/Javiiii12</text>
+  <text x="590" y="309" text-anchor="middle" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#64748B" letter-spacing="2">[ AUTO-GENERATED &#183; GITHUB ACTIONS ]</text>
+  <text x="1140" y="309" text-anchor="end" font-family="'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="10.5" fill="#64748B" letter-spacing="1">JMV // 2026</text>
+</g>
+<rect x="0.5" y="0.5" width="1179" height="319" rx="18" fill="none" stroke="#E2E8F0"/>
+</svg>
