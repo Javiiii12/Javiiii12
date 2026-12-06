@@ -1,9 +1,9 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Javiiii12/Javiiii12/main/assets/hero-dark.svg?v=6">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Javiiii12/Javiiii12/main/assets/hero-light.svg?v=6">
-  <img src="https://raw.githubusercontent.com/Javiiii12/Javiiii12/main/assets/hero-light.svg?v=6" alt="Javier M. — Cybersecurity Specialist & Full Stack Developer" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Javiiii12/Javiiii12/main/assets/hero-dark.svg?v=7">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Javiiii12/Javiiii12/main/assets/hero-light.svg?v=7">
+  <img src="https://raw.githubusercontent.com/Javiiii12/Javiiii12/main/assets/hero-light.svg?v=7" alt="Javier MV — Cybersecurity Specialist & Full Stack Developer" width="100%">
 </picture>
 
 <br/>

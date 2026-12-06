@@ -1,13 +1,10 @@
 # -*- coding: utf-8 -*-
 """Genera la portada y los titulos SVG del perfil de GitHub de Javiiii12."""
-import base64
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 ASSETS = ROOT / "assets"
 ASSETS.mkdir(exist_ok=True)
-
-photo = base64.b64encode((ASSETS / "perfil.jpg").read_bytes()).decode("ascii")
 
 THEMES = {
     "dark": {
@@ -29,7 +26,7 @@ FF = "'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospa
 
 def hero(theme: str) -> str:
     c = THEMES[theme]
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="620" viewBox="0 0 1180 620" role="img" aria-label="Javier M. - Cybersecurity Specialist and Full Stack Developer">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="620" viewBox="0 0 1180 620" role="img" aria-label="Javier MV - Cybersecurity Specialist and Full Stack Developer">
 <defs>
   <clipPath id="frame"><rect width="1180" height="620" rx="18"/></clipPath>
   <clipPath id="portrait"><rect x="56" y="96" width="330" height="400" rx="10"/></clipPath>
@@ -70,20 +67,28 @@ def hero(theme: str) -> str:
   <circle cx="28" cy="27" r="5" fill="{c['red']}" opacity="0.9"/>
   <circle cx="46" cy="27" r="5" fill="{c['amber']}" opacity="0.9"/>
   <circle cx="64" cy="27" r="5" fill="{c['green']}" opacity="0.9"/>
-  <text x="590" y="32" text-anchor="middle" font-family="{FF}" font-size="12" fill="{c['muted']}" letter-spacing="1.5">javier@jm: ~/profile &#8212; zsh</text>
+  <text x="590" y="32" text-anchor="middle" font-family="{FF}" font-size="12" fill="{c['muted']}" letter-spacing="1.5">javier@jmv: ~/profile &#8212; zsh</text>
   <text x="1132" y="32" text-anchor="end" font-family="{FF}" font-size="11" fill="{c['green']}" letter-spacing="2">&#9679; SECURE_SESSION</text>
   <line x1="0" y1="54" x2="1180" y2="54" stroke="{c['border']}"/>
 
-  <!-- retrato -->
+  <!-- avatar / monograma JMV (sin foto) -->
   <rect x="54" y="94" width="334" height="404" rx="12" fill="{c['panel']}" stroke="{c['border']}"/>
-  <image x="56" y="96" width="330" height="400" preserveAspectRatio="xMidYMid slice" clip-path="url(#portrait)" href="data:image/jpeg;base64,{photo}"/>
-  <rect x="56" y="96" width="330" height="400" rx="10" fill="url(#photoShade)"/>
   <g clip-path="url(#portrait)">
-    <text x="215" y="462" text-anchor="middle" font-family="{FF}" font-size="88" font-weight="800" fill="{c['cyan']}" letter-spacing="8" opacity="0.3" transform="rotate(-10 215 462)">JMV</text>
+    <rect x="56" y="96" width="330" height="400" fill="{c['panel2']}"/>
+    <rect x="56" y="96" width="330" height="400" fill="url(#dots)" opacity="0.5"/>
+    <circle cx="221" cy="300" r="128" fill="url(#glowCyan)"/>
+    <circle cx="221" cy="300" r="122" fill="none" stroke="{c['border']}"/>
+    <circle cx="221" cy="300" r="104" fill="none" stroke="{c['cyan']}" opacity="0.22" stroke-dasharray="2 7"/>
+    <text x="221" y="318" text-anchor="middle" font-family="{FF}" font-size="96" font-weight="800" fill="{c['cyan']}" letter-spacing="6">JMV</text>
+    <line x1="146" y1="342" x2="296" y2="342" stroke="url(#accent)" stroke-width="2"/>
+    <text x="221" y="365" text-anchor="middle" font-family="{FF}" font-size="9" fill="{c['muted']}" letter-spacing="3">CYBERSECURITY</text>
+    <text x="221" y="381" text-anchor="middle" font-family="{FF}" font-size="9" fill="{c['dim']}" letter-spacing="3">FULL STACK</text>
+    <path d="M96 136 h-24 v-24" fill="none" stroke="{c['cyan']}" stroke-width="1.5" opacity="0.45"/>
+    <path d="M346 136 h24 v-24" fill="none" stroke="{c['cyan']}" stroke-width="1.5" opacity="0.45"/>
+    <path d="M96 456 h-24 v24" fill="none" stroke="{c['cyan']}" stroke-width="1.5" opacity="0.45"/>
+    <path d="M346 456 h24 v24" fill="none" stroke="{c['cyan']}" stroke-width="1.5" opacity="0.45"/>
   </g>
   <rect x="56" y="96" width="330" height="400" rx="10" fill="none" stroke="{c['cyan']}" opacity="0.35"/>
-  <rect x="70" y="110" width="52" height="22" rx="3" fill="{c['bg']}" opacity="0.72"/>
-  <text x="96" y="125" text-anchor="middle" font-family="{FF}" font-size="10" fill="{c['cyan']}" letter-spacing="2">JM</text>
 
   <!-- esquinas -->
   <g stroke="{c['cyan']}" stroke-width="2" fill="none" opacity="0.85">
@@ -95,11 +100,11 @@ def hero(theme: str) -> str:
 
   <!-- identidad -->
   <text x="430" y="132" font-family="{FF}" font-size="12" fill="{c['green']}" letter-spacing="3.5">[ CYBERSECURITY SPECIALIST ]</text>
-  <text x="428" y="232" font-family="{FF}" font-size="54" font-weight="800" fill="{c['text']}" letter-spacing="1">JAVIER <tspan fill="{c['cyan']}">M.</tspan><tspan fill="{c['dim']}" font-size="22" font-weight="400" letter-spacing="3">  //  JM</tspan></text>
+  <text x="428" y="232" font-family="{FF}" font-size="54" font-weight="800" fill="{c['text']}" letter-spacing="1">JAVIER <tspan fill="{c['cyan']}">MV</tspan></text>
   <text x="430" y="305" font-family="{FF}" font-size="18" fill="{c['muted']}">Cybersecurity Specialist &amp; Full Stack Developer</text>
 
   <!-- prompt -->
-  <text x="430" y="352" font-family="{FF}" font-size="14" fill="{c['cyan']}">javier@jm:~$<tspan fill="{c['muted']}"> cat ./profile.json</tspan></text>
+  <text x="430" y="352" font-family="{FF}" font-size="14" fill="{c['cyan']}">javier@jmv:~$<tspan fill="{c['muted']}"> cat ./profile.json</tspan></text>
   <line x1="430" y1="366" x2="1124" y2="366" stroke="{c['border']}" opacity="0.8"/>
 
   <g font-family="{FF}" font-size="15" fill="{c['muted']}">
