@@ -29,7 +29,7 @@ FF = "'JetBrains Mono','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospa
 
 def hero(theme: str) -> str:
     c = THEMES[theme]
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="620" viewBox="0 0 1180 620" role="img" aria-label="Javier Martinez - Cybersecurity Specialist and Full Stack Developer">
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="620" viewBox="0 0 1180 620" role="img" aria-label="Javier M. - Cybersecurity Specialist and Full Stack Developer">
 <defs>
   <clipPath id="frame"><rect width="1180" height="620" rx="18"/></clipPath>
   <clipPath id="portrait"><rect x="56" y="96" width="330" height="400" rx="10"/></clipPath>
@@ -92,8 +92,7 @@ def hero(theme: str) -> str:
 
   <!-- identidad -->
   <text x="430" y="132" font-family="{FF}" font-size="12" fill="{c['green']}" letter-spacing="3.5">[ CYBERSECURITY SPECIALIST ]</text>
-  <text x="428" y="207" font-family="{FF}" font-size="54" font-weight="800" fill="{c['text']}" letter-spacing="1">JAVIER</text>
-  <text x="428" y="267" font-family="{FF}" font-size="54" font-weight="800" fill="{c['cyan']}" letter-spacing="1">MART&#205;NEZ<tspan fill="{c['dim']}" font-size="24" font-weight="400" letter-spacing="3">  //  JM</tspan></text>
+  <text x="428" y="232" font-family="{FF}" font-size="54" font-weight="800" fill="{c['text']}" letter-spacing="1">JAVIER <tspan fill="{c['cyan']}">M.</tspan><tspan fill="{c['dim']}" font-size="22" font-weight="400" letter-spacing="3">  //  JM</tspan></text>
   <text x="430" y="305" font-family="{FF}" font-size="18" fill="{c['muted']}">Cybersecurity Specialist &amp; Full Stack Developer</text>
 
   <!-- prompt -->

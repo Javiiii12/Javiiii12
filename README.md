@@ -1,16 +1,16 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Javiiii12/Javiiii12/main/assets/hero-dark.svg?v=4">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Javiiii12/Javiiii12/main/assets/hero-light.svg?v=4">
-  <img src="https://raw.githubusercontent.com/Javiiii12/Javiiii12/main/assets/hero-light.svg?v=4" alt="Javier Martínez — Cybersecurity Specialist & Full Stack Developer" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Javiiii12/Javiiii12/main/assets/hero-dark.svg?v=5">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Javiiii12/Javiiii12/main/assets/hero-light.svg?v=5">
+  <img src="https://raw.githubusercontent.com/Javiiii12/Javiiii12/main/assets/hero-light.svg?v=5" alt="Javier M. — Cybersecurity Specialist & Full Stack Developer" width="100%">
 </picture>
 
 <br/>
 
 <a href="https://javiiii12.github.io/portfolio-jmv/"><img src="https://img.shields.io/badge/PORTFOLIO-LIVE-0B1220?style=for-the-badge&logo=googlechrome&logoColor=22D3EE&labelColor=020617" alt="Portfolio"></a>
 <a href="https://app.hackthebox.com/profile/1381397"><img src="https://img.shields.io/badge/HACK_THE_BOX-MASTER_%7C_LVL_68-0B1220?style=for-the-badge&logo=hackthebox&logoColor=9FEF00&labelColor=020617" alt="Hack The Box"></a>
-<a href="https://www.linkedin.com/in/javier-martinez-valiente"><img src="https://img.shields.io/badge/LINKEDIN-JAVIER_MART%C3%8DNEZ-0B1220?style=for-the-badge&logo=linkedin&logoColor=22D3EE&labelColor=020617" alt="LinkedIn"></a>
+<a href="https://www.linkedin.com/in/javier-martinez-valiente"><img src="https://img.shields.io/badge/LINKEDIN-0B1220?style=for-the-badge&logo=linkedin&logoColor=22D3EE&labelColor=020617" alt="LinkedIn"></a>
 
 <br/><br/>
 
