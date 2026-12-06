@@ -78,6 +78,9 @@ def hero(theme: str) -> str:
   <rect x="54" y="94" width="334" height="404" rx="12" fill="{c['panel']}" stroke="{c['border']}"/>
   <image x="56" y="96" width="330" height="400" preserveAspectRatio="xMidYMid slice" clip-path="url(#portrait)" href="data:image/jpeg;base64,{photo}"/>
   <rect x="56" y="96" width="330" height="400" rx="10" fill="url(#photoShade)"/>
+  <g clip-path="url(#portrait)">
+    <text x="215" y="462" text-anchor="middle" font-family="{FF}" font-size="88" font-weight="800" fill="{c['cyan']}" letter-spacing="8" opacity="0.3" transform="rotate(-10 215 462)">JMV</text>
+  </g>
   <rect x="56" y="96" width="330" height="400" rx="10" fill="none" stroke="{c['cyan']}" opacity="0.35"/>
   <rect x="70" y="110" width="52" height="22" rx="3" fill="{c['bg']}" opacity="0.72"/>
   <text x="96" y="125" text-anchor="middle" font-family="{FF}" font-size="10" fill="{c['cyan']}" letter-spacing="2">JM</text>
