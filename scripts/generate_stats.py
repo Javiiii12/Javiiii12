@@ -202,7 +202,7 @@ def card(theme, d):
   <line x1="0" y1="286" x2="1180" y2="286" stroke="url(#accent)" opacity="0.5"/>
   <text x="40" y="309" font-family="{FF}" font-size="10.5" fill="{c['dim']}" letter-spacing="1">github.com/{LOGIN}</text>
   <text x="590" y="309" text-anchor="middle" font-family="{FF}" font-size="10.5" fill="{c['dim']}" letter-spacing="2">[ AUTO-GENERATED &#183; GITHUB ACTIONS ]</text>
-  <text x="1140" y="309" text-anchor="end" font-family="{FF}" font-size="10.5" fill="{c['dim']}" letter-spacing="1">JMV // {d['updated'][:4]}</text>
+  <text x="1140" y="309" text-anchor="end" font-family="{FF}" font-size="10.5" fill="{c['dim']}" letter-spacing="1">JM // {d['updated'][:4]}</text>
 </g>
 <rect x="0.5" y="0.5" width="1179" height="319" rx="18" fill="none" stroke="{c['border']}"/>
 </svg>

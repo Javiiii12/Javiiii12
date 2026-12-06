@@ -1,16 +1,14 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Javiiii12/Javiiii12/main/assets/hero-dark.svg?v=3">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Javiiii12/Javiiii12/main/assets/hero-light.svg?v=3">
-  <img src="https://raw.githubusercontent.com/Javiiii12/Javiiii12/main/assets/hero-light.svg?v=3" alt="Javier Martínez Valiente — Cybersecurity Specialist & Full Stack Developer" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Javiiii12/Javiiii12/main/assets/hero-dark.svg?v=4">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Javiiii12/Javiiii12/main/assets/hero-light.svg?v=4">
+  <img src="https://raw.githubusercontent.com/Javiiii12/Javiiii12/main/assets/hero-light.svg?v=4" alt="Javier Martínez — Cybersecurity Specialist & Full Stack Developer" width="100%">
 </picture>
 
 <br/>
 
 <a href="https://javiiii12.github.io/portfolio-jmv/"><img src="https://img.shields.io/badge/PORTFOLIO-LIVE-0B1220?style=for-the-badge&logo=googlechrome&logoColor=22D3EE&labelColor=020617" alt="Portfolio"></a>
-<a href="https://javiiii12.github.io/portfolio-jmv/Martinez_Valiente_Javier_2026.pdf"><img src="https://img.shields.io/badge/DOWNLOAD-CV-0B1220?style=for-the-badge&logo=adobeacrobatreader&logoColor=F87171&labelColor=020617" alt="Descargar CV"></a>
-<a href="mailto:Javier_martinez92@hotmail.com"><img src="https://img.shields.io/badge/EMAIL-CONTACT-0B1220?style=for-the-badge&logo=gmail&logoColor=FBBF24&labelColor=020617" alt="Email"></a>
 <a href="https://app.hackthebox.com/profile/1381397"><img src="https://img.shields.io/badge/HACK_THE_BOX-MASTER_%7C_LVL_68-0B1220?style=for-the-badge&logo=hackthebox&logoColor=9FEF00&labelColor=020617" alt="Hack The Box"></a>
 <a href="https://www.linkedin.com/in/javier-martinez-valiente"><img src="https://img.shields.io/badge/LINKEDIN-JAVIER_MART%C3%8DNEZ-0B1220?style=for-the-badge&logo=linkedin&logoColor=22D3EE&labelColor=020617" alt="LinkedIn"></a>
 
@@ -18,7 +16,7 @@
 
 **Audito sistemas, rompo aplicaciones (con permiso) y después las construyo mejor.**
 
-Especialista en **Ciberseguridad** y **Full Stack Developer** desde Albacete. Combino pentesting web, Red Team y hardening con desarrollo seguro en **Angular, TypeScript y Python**. Actualmente compagino el segundo año de **ASIR** con proyectos propios de seguridad y desarrollo.
+Especialista en **Ciberseguridad** y **Full Stack Developer**. Combino pentesting web, Red Team y hardening con desarrollo seguro en **Angular, TypeScript y Python**. Actualmente compagino el segundo año de **ASIR** con proyectos propios de seguridad y desarrollo.
 
 <br/>
 
@@ -362,16 +360,11 @@ Especialista en **Ciberseguridad** y **Full Stack Developer** desde Albacete. Co
 <a href="https://github.com/Javiiii12"><img src="https://img.shields.io/badge/GitHub-0B1220?style=for-the-badge&logo=github&logoColor=F8FAFC&labelColor=020617" alt="GitHub" /></a>
 &nbsp;
 <a href="https://app.hackthebox.com/profile/1381397"><img src="https://img.shields.io/badge/Hack_The_Box-0B1220?style=for-the-badge&logo=hackthebox&logoColor=9FEF00&labelColor=020617" alt="Hack The Box" /></a>
-&nbsp;
-<a href="mailto:Javier_martinez92@hotmail.com"><img src="https://img.shields.io/badge/Email-0B1220?style=for-the-badge&logo=gmail&logoColor=FBBF24&labelColor=020617" alt="Email" /></a>
-&nbsp;
-<a href="https://javiiii12.github.io/portfolio-jmv/Martinez_Valiente_Javier_2026.pdf"><img src="https://img.shields.io/badge/CV-0B1220?style=for-the-badge&logo=adobeacrobatreader&logoColor=F87171&labelColor=020617" alt="CV" /></a>
 
 <br/><br/>
 
 > **"Primero lo rompo, luego lo entiendo, después lo construyo más seguro."**
 
-<sub>📍 Albacete, España · 🌍 Remoto · 🟢 Abierto a oportunidades en <b>Offensive Security</b>, <b>AppSec</b> o <b>DevSecOps</b></sub><br/>
-<sub>📬 <a href="mailto:Javier_martinez92@hotmail.com">Javier_martinez92@hotmail.com</a> · ⚡ Respondo en menos de 24 h</sub>
+<sub>🌍 Remoto</sub>
 
 </div>

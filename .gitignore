@@ -1,0 +1,6 @@
+# Fotos de trabajo: nunca se publican, solo se embeben en los SVG
+assets/perfil-original.jpg
+assets/perfil.jpg
+
+__pycache__/
+*.pyc
